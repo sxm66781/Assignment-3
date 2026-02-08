@@ -1,0 +1,519 @@
+{
+  "quicksort": {
+    "trials": 3,
+    "sizes": {
+      "1000": {
+        "random": {
+          "randomized": {
+            "time_sec_avg": 0.009237666614353657,
+            "time_sec_trials": [
+              0.011176200001500547,
+              0.008151799906045198,
+              0.008384999935515225
+            ],
+            "peak_mem_bytes_avg": 3064,
+            "peak_mem_bytes_trials": [
+              3456,
+              2872,
+              2864
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.005411800035896401,
+            "time_sec_trials": [
+              0.0036555000115185976,
+              0.007084100041538477,
+              0.005495800054632127
+            ],
+            "peak_mem_bytes_avg": 85,
+            "peak_mem_bytes_trials": [
+              64,
+              96,
+              96
+            ]
+          }
+        },
+        "sorted": {
+          "randomized": {
+            "time_sec_avg": 0.008646699987972776,
+            "time_sec_trials": [
+              0.007459699991159141,
+              0.009575100033544004,
+              0.008905299939215183
+            ],
+            "peak_mem_bytes_avg": 2885,
+            "peak_mem_bytes_trials": [
+              2952,
+              2840,
+              2864
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.019399533319907885,
+            "time_sec_trials": [
+              0.021305899950675666,
+              0.017938800039701164,
+              0.01895389996934682
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "reverse_sorted": {
+          "randomized": {
+            "time_sec_avg": 0.007253833309126397,
+            "time_sec_trials": [
+              0.007326199905946851,
+              0.004680700018070638,
+              0.009754600003361702
+            ],
+            "peak_mem_bytes_avg": 2869,
+            "peak_mem_bytes_trials": [
+              2920,
+              2816,
+              2872
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.22462270001415163,
+            "time_sec_trials": [
+              0.20216760004404932,
+              0.1852735000429675,
+              0.2864269999554381
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "repeated": {
+          "randomized": {
+            "time_sec_avg": 0.0004795333758617441,
+            "time_sec_trials": [
+              0.0006228000856935978,
+              0.00032620003912597895,
+              0.0004896000027656555
+            ],
+            "peak_mem_bytes_avg": 2736,
+            "peak_mem_bytes_trials": [
+              2744,
+              2736,
+              2728
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.0003586999761561553,
+            "time_sec_trials": [
+              0.00035559991374611855,
+              0.00027550000231713057,
+              0.0004450000124052167
+            ],
+            "peak_mem_bytes_avg": 24,
+            "peak_mem_bytes_trials": [
+              24,
+              24,
+              24
+            ]
+          }
+        }
+      },
+      "5000": {
+        "random": {
+          "randomized": {
+            "time_sec_avg": 0.04305016664632907,
+            "time_sec_trials": [
+              0.05575159995350987,
+              0.039956699940375984,
+              0.033442200045101345
+            ],
+            "peak_mem_bytes_avg": 2760,
+            "peak_mem_bytes_trials": [
+              2768,
+              2760,
+              2752
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.038163533356661596,
+            "time_sec_trials": [
+              0.035615600063465536,
+              0.035165300010703504,
+              0.043709699995815754
+            ],
+            "peak_mem_bytes_avg": 64,
+            "peak_mem_bytes_trials": [
+              64,
+              64,
+              64
+            ]
+          }
+        },
+        "sorted": {
+          "randomized": {
+            "time_sec_avg": 0.04926163334554682,
+            "time_sec_trials": [
+              0.05953089997638017,
+              0.04748690000269562,
+              0.040767100057564676
+            ],
+            "peak_mem_bytes_avg": 2736,
+            "peak_mem_bytes_trials": [
+              2744,
+              2736,
+              2728
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.13934770001408955,
+            "time_sec_trials": [
+              0.15124160004779696,
+              0.13808449998032302,
+              0.12871700001414865
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "reverse_sorted": {
+          "randomized": {
+            "time_sec_avg": 0.03483106665468464,
+            "time_sec_trials": [
+              0.038664799998514354,
+              0.029426899971440434,
+              0.03640149999409914
+            ],
+            "peak_mem_bytes_avg": 2709,
+            "peak_mem_bytes_trials": [
+              2720,
+              2712,
+              2696
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 4.1787772999765975,
+            "time_sec_trials": [
+              4.391507499967702,
+              3.810263799969107,
+              4.334560599992983
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "repeated": {
+          "randomized": {
+            "time_sec_avg": 0.0007174999918788671,
+            "time_sec_trials": [
+              0.0006883000023663044,
+              0.0007914999732747674,
+              0.0006726999999955297
+            ],
+            "peak_mem_bytes_avg": 2624,
+            "peak_mem_bytes_trials": [
+              2632,
+              2624,
+              2616
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.0007801333364720145,
+            "time_sec_trials": [
+              0.0008511999621987343,
+              0.0008465000428259373,
+              0.0006427000043913722
+            ],
+            "peak_mem_bytes_avg": 24,
+            "peak_mem_bytes_trials": [
+              24,
+              24,
+              24
+            ]
+          }
+        }
+      },
+      "10000": {
+        "random": {
+          "randomized": {
+            "time_sec_avg": 0.06331736668168257,
+            "time_sec_trials": [
+              0.061860700021497905,
+              0.0683382999850437,
+              0.05975310003850609
+            ],
+            "peak_mem_bytes_avg": 2656,
+            "peak_mem_bytes_trials": [
+              2664,
+              2656,
+              2648
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.054348300017106034,
+            "time_sec_trials": [
+              0.05579140002373606,
+              0.05461610003840178,
+              0.05263739998918027
+            ],
+            "peak_mem_bytes_avg": 64,
+            "peak_mem_bytes_trials": [
+              64,
+              64,
+              64
+            ]
+          }
+        },
+        "sorted": {
+          "randomized": {
+            "time_sec_avg": 0.06299809998987864,
+            "time_sec_trials": [
+              0.06349289999343455,
+              0.06603280000854284,
+              0.05946859996765852
+            ],
+            "peak_mem_bytes_avg": 2690,
+            "peak_mem_bytes_trials": [
+              2712,
+              2648,
+              2712
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.3163885000006606,
+            "time_sec_trials": [
+              0.285544199985452,
+              0.3074690999928862,
+              0.3561522000236437
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "reverse_sorted": {
+          "randomized": {
+            "time_sec_avg": 0.05832646666870763,
+            "time_sec_trials": [
+              0.07122120005078614,
+              0.050158999976702034,
+              0.053599199978634715
+            ],
+            "peak_mem_bytes_avg": 2690,
+            "peak_mem_bytes_trials": [
+              2712,
+              2648,
+              2712
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 15.06141960003879,
+            "time_sec_trials": [
+              14.05497220007237,
+              13.329462200053968,
+              17.79982439999003
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "repeated": {
+          "randomized": {
+            "time_sec_avg": 0.002517533333351215,
+            "time_sec_trials": [
+              0.004353599972091615,
+              0.0016527000116184354,
+              0.0015463000163435936
+            ],
+            "peak_mem_bytes_avg": 2592,
+            "peak_mem_bytes_trials": [
+              2592,
+              2592,
+              2592
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.001480833316842715,
+            "time_sec_trials": [
+              0.0012716000201180577,
+              0.0015875999815762043,
+              0.0015832999488338828
+            ],
+            "peak_mem_bytes_avg": 24,
+            "peak_mem_bytes_trials": [
+              24,
+              24,
+              24
+            ]
+          }
+        }
+      },
+      "20000": {
+        "random": {
+          "randomized": {
+            "time_sec_avg": 0.14304383335790286,
+            "time_sec_trials": [
+              0.13489129999652505,
+              0.12001080007757992,
+              0.17422939999960363
+            ],
+            "peak_mem_bytes_avg": 2690,
+            "peak_mem_bytes_trials": [
+              2712,
+              2648,
+              2712
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.14269630001702657,
+            "time_sec_trials": [
+              0.12047820002771914,
+              0.1455335000064224,
+              0.16207720001693815
+            ],
+            "peak_mem_bytes_avg": 64,
+            "peak_mem_bytes_trials": [
+              64,
+              64,
+              64
+            ]
+          }
+        },
+        "sorted": {
+          "randomized": {
+            "time_sec_avg": 0.14805670001078397,
+            "time_sec_trials": [
+              0.1624565999954939,
+              0.14080359996296465,
+              0.14090990007389337
+            ],
+            "peak_mem_bytes_avg": 2712,
+            "peak_mem_bytes_trials": [
+              2712,
+              2712,
+              2712
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.9415610333283743,
+            "time_sec_trials": [
+              1.0987287999596447,
+              0.8553993999958038,
+              0.8705549000296742
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "reverse_sorted": {
+          "randomized": {
+            "time_sec_avg": 0.14298770002399883,
+            "time_sec_trials": [
+              0.1443994001019746,
+              0.1391241999808699,
+              0.14543949998915195
+            ],
+            "peak_mem_bytes_avg": 2712,
+            "peak_mem_bytes_trials": [
+              2712,
+              2712,
+              2712
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 74.47545006673317,
+            "time_sec_trials": [
+              72.74742650007829,
+              76.04353800008539,
+              74.63538570003584
+            ],
+            "peak_mem_bytes_avg": 32,
+            "peak_mem_bytes_trials": [
+              32,
+              32,
+              32
+            ]
+          }
+        },
+        "repeated": {
+          "randomized": {
+            "time_sec_avg": 0.004354833353621264,
+            "time_sec_trials": [
+              0.0030626000370830297,
+              0.0068373000249266624,
+              0.0031645999988541007
+            ],
+            "peak_mem_bytes_avg": 2592,
+            "peak_mem_bytes_trials": [
+              2592,
+              2592,
+              2592
+            ]
+          },
+          "deterministic_first_pivot": {
+            "time_sec_avg": 0.0061440999852493405,
+            "time_sec_trials": [
+              0.0067365000722929835,
+              0.0067925999173894525,
+              0.004903199966065586
+            ],
+            "peak_mem_bytes_avg": 24,
+            "peak_mem_bytes_trials": [
+              24,
+              24,
+              24
+            ]
+          }
+        }
+      }
+    }
+  },
+  "hashing": {
+    "n_inserted": 50000,
+    "final_capacity": 102877,
+    "final_load_factor": 0.3888041058740049,
+    "insert": {
+      "time_sec": 2.5558144999668,
+      "peak_mem_bytes": 18273788
+    },
+    "search_success": {
+      "time_sec": 0.14149840001482517,
+      "peak_mem_bytes": 3336,
+      "queries": 10000
+    },
+    "search_fail": {
+      "time_sec": 0.17130169994197786,
+      "peak_mem_bytes": 200,
+      "queries": 10000
+    },
+    "delete": {
+      "time_sec": 0.15751180006191134,
+      "peak_mem_bytes": 80776,
+      "deletes": 10000
+    }
+  }
+}
